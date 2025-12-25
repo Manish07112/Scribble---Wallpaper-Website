@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scribble - Free HD Wallpapers</title>
+  <link rel="stylesheet" href="Scribble.css">
+</head>
+<div class="header">
+  <h2>Scribble</h2>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <div class="nav" id="navMenu">
+    <a href="#" onclick="loadImages()">Home</a>
+    <a href="#" onclick="loadImages()">Wallpapers</a>
+    <a href="#" onclick="loadImages('')">Categories</a>
+    <a href="#" onclick="showSavedImages()">Saved</a>
+    <a href="#">Contact</a>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+  </div>
+</div>
+
+<section class="banner">
+  <h1>Stunning HD Wallpapers</h1>
+  <p class="quote">"A beautiful wallpaper is a window to your imagination."</p>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search wallpapers..." oninput="searchImages()">
+  </div>
+  <div class="filters-container">
+    <div class="filters">
+      <button onclick="loadImages('')">All</button>
+      <button onclick="loadImages('nature')">Nature</button>
+      <button onclick="loadImages('city')">City</button>
+      <button onclick="loadImages('anime')">Anime</button>
+      <button onclick="loadImages('abstract')">Abstract</button>
+      <button onclick="loadImages('cars')">Cars</button>
+      <button onclick="loadImages('space')">Space</button>
+      <button onclick="loadImages('technology')">Technology</button>
+      <button onclick="loadImages('animals')">Animals</button>
+      <button onclick="loadImages('flowers')">Flowers</button>
+    </div>
+  </div>
+</section>
+
+<div class="gallery" id="gallery">
+  <p style="text-align:center; color:#aaa;">Loading images...</p>
+</div>
+
+<footer>
+  © 2025 Scribble | Images from <a href="https://unsplash.com" target="_blank">Unsplash</a>
+  <a href="#" target="_blank">Privacy policy</a>
+</footer>
+
+  <script src="Scribble.js"></script>
+
+
+</body>
+
+</html>
